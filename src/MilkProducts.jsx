@@ -34,7 +34,7 @@ function MilkProducts() {
   
   fontWeight: "600"
 }}>Dairy dreams come true </h1>
-      {/* {error && <h2 className="error-text">Error: {error}</h2>} */}
+      {error && <h2 className="error-text">Error: {error}</h2>}
 
       <div className="milk-container">
         {currentItems.map((item) => (

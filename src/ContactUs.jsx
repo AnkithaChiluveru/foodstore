@@ -48,27 +48,6 @@ function ContactUs() {
             </div>
           </div>
         </div>
-{/* 
-        <form className="contact-form">
-          <h2>Send us a message</h2>
-          <p>We promise to read every message and respond with care 💌</p>
-
-          <div className="form-group">
-            <input type="text" placeholder="Your Name" required />
-          </div>
-
-          <div className="form-group">
-            <input type="email" placeholder="Your Email" required />
-          </div>
-
-          <div className="form-group">
-            <textarea placeholder="Your Message" rows="5" required></textarea>
-          </div>
-
-          <button type="submit" className="submit-btn">
-            🚀 Send Message
-          </button>
-        </form> */}
       </div>
     </div>
   );

@@ -23,26 +23,3 @@ apiUrl.interceptors.request.use(
 )
   export default apiUrl;
 
-
-// apiUrl.interceptors.request.use(
-//   (config) => {
-//     const token = localStorage.getItem("token");
-
-//     // ❌ No token → stop request here & trigger error
-//     if (!token) {
-//       return Promise.reject({
-//         response: {
-//           status: 401,
-//           data: { message: "Unauthorized: No token provided" },
-//         },
-//       });
-//     }
-
-//     // ✔ Token exists → attach it
-//     config.headers["Authorization"] = `Bearer ${token}`;
-//     return config;
-//   }
-// );
-
-
-//export default apiUrl;

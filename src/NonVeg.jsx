@@ -29,7 +29,7 @@ function NonVeg() {
   if (loading) return <h2>Loading non-veg items...</h2>;
 
   // ---------- ERROR UI ----------
-  //if (error) return <h2>Error: {error}</h2>;
+  if (error) return <h2>Error: {error}</h2>;
 
   return (
     <>

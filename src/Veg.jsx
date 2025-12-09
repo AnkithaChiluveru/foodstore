@@ -7,7 +7,12 @@ import { toast } from "react-toastify";
 function Veg() {
   const dispatch = useDispatch();
   const { vegItems, loading, error } = useSelector((state) => state.veg);
+  
+  // ---------- LOADING UI ----------
+  if (loading) return <h2>Loading non-veg items...</h2>;
 
+  // ---------- ERROR UI ----------
+  if (error) return <h2>Error: {error}</h2>;
   const [currentPage, setCurrentPage] = useState(1);
   const itemsPerPage = 6;
 

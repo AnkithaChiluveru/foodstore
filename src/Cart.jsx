@@ -60,38 +60,7 @@ function Cart() {
   const payerName = "Ankitha";
   const upiLink = `upi://pay?pa=${upiId}&pn=${payerName}&am=${netAmount}&cu=INR`;
 
-  // CHECKOUT
-  // const handleCheckout = () => {
-  //   if (cartItems.length === 0) {
-  //     Swal.fire("Cart is empty!", "Please add items to checkout.", "warning");
-  //     return;
-  //   }
-
-  //   const orderData = {
-  //     items: cartItems.map((item) => ({
-  //       ...item,
-  //       price: Number(item.price),
-  //       quantity: Number(item.quantity),
-  //       subtotal: Number(item.price) * Number(item.quantity),
-  //     })),
-  //     totalAmount,
-  //     discountAmount,
-  //     gst,
-  //     netAmount,
-  //     orderDate: new Date(),
-  //   };
-
-  //   Swal.fire({
-  //     icon: "success",
-  //     title: "Order Placed!",
-  //     text: "Your order has been successfully placed.",
-  //     showConfirmButton: false,
-  //     timer: 1500,
-  //   }).then(() => {
-  //     dispatch(placeOrder(orderData));
-  //     navigate("/orders");
-  //   });
-  // };
+  
 
   const handleCheckout = () => {
   if (cartItems.length === 0) {

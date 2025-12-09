@@ -22,10 +22,10 @@ function Drinks() {
     return <h2 style={{ textAlign: "center" }}>Loading Drinks...</h2>;
   }
 
-  // ERROR UI
-  // if (error) {
-  //   return <h2 style={{ textAlign: "center", color: "red" }}>{error}</h2>;
-  // }
+  //ERROR UI
+  if (error) {
+    return <h2 style={{ textAlign: "center", color: "red" }}>{error}</h2>;
+  }
 
   // PAGINATION LOGIC
   const totalPages = Math.ceil(drinks.length / drinksPerPage);
