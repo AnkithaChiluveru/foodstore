@@ -48,7 +48,7 @@ function ContactUs() {
             </div>
           </div>
         </div>
-
+{/* 
         <form className="contact-form">
           <h2>Send us a message</h2>
           <p>We promise to read every message and respond with care 💌</p>
@@ -68,7 +68,7 @@ function ContactUs() {
           <button type="submit" className="submit-btn">
             🚀 Send Message
           </button>
-        </form>
+        </form> */}
       </div>
     </div>
   );
