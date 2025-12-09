@@ -1,0 +1,98 @@
+/* NonVeg.css */
+
+.nonveg-container {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 20px;
+  padding: 20px;
+}
+
+.nonveg-item {
+  background: #fff;
+  border-radius: 12px;
+  padding: 12px;
+  box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+  text-align: center;
+  transition: transform 0.2s ease;
+}
+
+.nonveg-item:hover {
+  transform: translateY(-5px);
+}
+
+.nonveg-item img {
+  width: 100%;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.nonveg-item h3 {
+  font-size: 1rem;
+  margin: 8px 0 4px;
+}
+
+.nonveg-item p {
+  font-size: 0.8rem;
+  color: #555;
+  min-height: 45px;
+}
+
+.nonveg-item h4 {
+  margin: 8px 0;
+  font-size: 1rem;
+  color: #222;
+}
+
+.nonveg-item button {
+  padding: 6px 10px;
+  background: #4CAF50;;
+  border: none;
+  color: white;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.nonveg-item button:hover {
+  background:#3e8e41;
+}
+/* Pagination Container */
+.pagination-container {
+  text-align: center;
+  margin: 20px;
+}
+
+/* Normal page buttons (Previous / Next) */
+.page-btn {
+  padding: 8px 14px;
+  margin: 0 10px;
+  cursor: pointer;
+  border: 1px solid #000;
+  background: #fff;
+  border-radius: 6px;
+  font-size: 14px;
+}
+
+.page-btn:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+
+/* Number Buttons */
+.page-number-btn {
+  padding: 6px 12px;
+  margin: 0 5px;
+  border: 1px solid #000;
+  background: #fff;
+  cursor: pointer;
+  border-radius: 5px;
+  font-size: 14px;
+}
+
+/* Active Page */
+.page-number-btn.active {
+  background: #000;
+  color: #fff;
+}
+

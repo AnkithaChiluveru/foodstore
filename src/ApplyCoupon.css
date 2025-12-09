@@ -1,0 +1,40 @@
+/* Container */
+.coupon-container {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+/* Input box */
+.coupon-input {
+    padding: 10px;
+    width: 200px;
+    border: 2px solid #888;
+    border-radius: 8px;
+    outline: none;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.coupon-input:focus {
+    border-color: #4caf50;
+    box-shadow: 0 0 5px #4caf50;
+}
+
+/* Button */
+.coupon-btn {
+    padding: 10px 20px;
+    background-color: #4598a0;
+    border: none;
+    color: white;
+    font-size: 16px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* .coupon-btn:hover {
+    background-color: #4598a0;
+    transform: scale(1.05);
+} */
